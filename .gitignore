@@ -1,0 +1,14 @@
+# Screenshots produced by the verify phase
+qa/
+screenshots/
+*.png
+
+# Node / Playwright
+node_modules/
+.playwright/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
